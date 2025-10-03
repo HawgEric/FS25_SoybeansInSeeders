@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="96">
+    <author>Warthog Mods</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Plant Soybeans With Seeders</en>
+        <de>Pflanzen Sie Sojabohnen Mit Sämaschinen</de>
+        <fr>Semer Du Soja Avec Des Semoirs</fr>
+    </title>
+    <description>
+        <en>
+            <![CDATA[            
+This mod removes the limit of soybeans only being able to be planted by planters.  Soybeans will now be available for planting with all seeders in game.
+]]>
+        </en>
+        <de>
+            <![CDATA[
+Dieser Mod hebt die Beschränkung auf, dass Sojabohnen nur von Pflanzmaschinen gepflanzt werden können. Sojabohnen können nun mit allen Sämaschinen im Spiel gepflanzt werden.            
+            ]]>
+        </de>
+        <fr>
+            <![CDATA[
+Ce mod supprime la limite selon laquelle le soja ne peut être planté que par des planteurs. Le soja pourra désormais être planté avec tous les semoirs du jeu.            
+            ]]>
+        </fr>
+    </description>
+    <iconFilename>icon_SoybeansInSeeders.dds</iconFilename>
+    <multiplayer supported="true" />
+        
+    <extraSourceFiles>
+        <sourceFile filename="src/loadFruitTypes.lua" />
+    </extraSourceFiles>
+</modDesc>
